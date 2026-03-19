@@ -1,0 +1,32 @@
+
+using Inheritance we should always keep in mind these points:
+
+* access modes order:
+ - public
+ - protected
+ - default
+ - private
+
+* subclasses can :
+ - add new fields
+ - add new behavior
+ - change fields -> hiding fields
+ - change behavior -> overriding
+
+
+
+* supper() :
+ - it will be optional if the parent Class has already a default constructor
+ - if we don't have the default constructor then it will be mandatory to use it otherwise that will cause compilation error.
+ - supper(...) can be used to target a specified constructor
+
+
+* this()
+ - we can use it in case of overloading constructor to target specified one within the same Class
+
+
+
+
+** WARN:
+ - we can't make use of more then one super() inside a constructor
+ - we can't use both super() and this() in the same constructor

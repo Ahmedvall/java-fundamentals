@@ -1,0 +1,3 @@
+Questions:
+- why not running directly the run methode inside Runnable interface, instead of injecting it inside the Thread ?
+

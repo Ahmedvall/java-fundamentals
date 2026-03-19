@@ -1,0 +1,14 @@
+
+Stack & Heap
+
+Stack:
+* we can only have one stack per thread
+* StackOverFlowError: appear when the stack is infinite and the memory allocated to that stack is full.
+
+
+Heap:
+* is the place were all needed object references will be stored.
+* the heap is splited to multiples parts (EDEN, S0, S1, OLD Generation, PERM Generation).
+  S0, S1 : survivor 0 and 1
+
+

@@ -1,0 +1,8 @@
+We will cover:
+
+- Math
+- System
+- Object
+- Byte, Short, Integer, Long, Float, Double, Character, Boolean
+- String, StringBuilder, StringBuffer
+- Throwable, Exception, Error, RuntimeException

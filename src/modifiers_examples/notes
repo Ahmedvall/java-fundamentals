@@ -1,0 +1,9 @@
+Learn more about java modifiers:
+https://www.w3schools.com/java/java_modifiers.asp
+
+
+final used on :
+
+- attributes considered as constants
+- methods to not been overridden by subclasses
+- classes to avoid extending them

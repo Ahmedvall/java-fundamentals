@@ -1,0 +1,3 @@
+
+Comparable<Dog> --> int compareTo(Dog d)
+Comparator<Dog> --> int compare(Dog d1, Dog d2)
